@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | Carpintería Artesanal</title>
+  <meta name="description" content="Conoce nuestro taller familiar de carpintería artesanal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🪵 Carpintería <span>Artesanal</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html">Trabajos</a></li>
+        <li><a href="nosotros.html" class="active">Nosotros</a></li>
+        <li><a href="contacto.html" class="btn btn-small">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Inicio</a> / Nosotros</p>
+        <h1>Sobre nosotros</h1>
+        <p>Un taller familiar con amor por la madera.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about">
+        <div>
+          <h2 class="section-title left">Nuestra historia</h2>
+          <p>Somos un taller familiar dedicado a la carpintería artesanal. Cada pieza se fabrica a mano, cuidando los detalles y usando maderas seleccionadas.</p>
+          <p>Trabajamos contigo desde la idea hasta la instalación, con precios justos y tiempos de entrega claros.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="stat-number" data-target="15">0</span><span class="stat-label">años de experiencia</span></div>
+          <div class="stat"><span class="stat-number" data-target="500">0</span><span class="stat-label">proyectos entregados</span></div>
+          <div class="stat"><span class="stat-number" data-target="100">0</span><span class="stat-label">% clientes satisfechos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Nuestros valores</h2>
+        <p class="section-subtitle">Lo que nos distingue en cada proyecto.</p>
+        <div class="cards cards-3">
+          <article class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Honestidad</h3>
+            <p>Precios claros, sin sorpresas ni costos ocultos.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🏆</div>
+            <h3>Calidad</h3>
+            <p>Materiales duraderos y acabados profesionales.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💬</div>
+            <h3>Cercanía</h3>
+            <p>Te acompañamos y escuchamos en cada etapa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <h2>Trabajemos juntos</h2>
+          <p>Visítanos en el taller o escríbenos.</p>
+        </div>
+        <a href="contacto.html" class="btn btn-light">Contáctanos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-logo">🪵 Carpintería Artesanal</p>
+        <p>Muebles a medida hechos con madera y dedicación.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html">Trabajos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Carpintería Artesanal. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

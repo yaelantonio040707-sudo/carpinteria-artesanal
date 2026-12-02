@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Carpintería Artesanal</title>
+  <meta name="description" content="Solicita tu cotización de muebles y trabajos de carpintería a medida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🪵 Carpintería <span>Artesanal</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html">Trabajos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" class="btn btn-small active">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+        <h1>Pide tu cotización</h1>
+        <p>Cuéntanos qué necesitas y te respondemos lo antes posible.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div>
+          <h2 class="section-title left">Datos de contacto</h2>
+          <ul class="contact-info">
+            <li>📍 Tu dirección aquí</li>
+            <li>📞 Tu teléfono aquí</li>
+            <li>✉️ tucorreo@ejemplo.com</li>
+            <li>🕗 Lun a Sáb, 9:00 – 18:00</li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <label>Nombre
+            <input type="text" name="nombre" required>
+          </label>
+          <label>Teléfono o correo
+            <input type="text" name="contacto" required>
+          </label>
+          <label>Servicio
+            <select name="servicio">
+              <option>Cocina integral</option>
+              <option>Puertas y ventanas</option>
+              <option>Closet o vestidor</option>
+              <option>Mueble a medida</option>
+              <option>Restauración</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label>Mensaje
+            <textarea name="mensaje" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Enviar</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-logo">🪵 Carpintería Artesanal</p>
+        <p>Muebles a medida hechos con madera y dedicación.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html">Trabajos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Carpintería Artesanal. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabajos | Carpintería Artesanal</title>
+  <meta name="description" content="Galería de trabajos: cocinas, muebles y puertas de madera hechos a medida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">🪵 Carpintería <span>Artesanal</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html" class="active">Trabajos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" class="btn btn-small">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Inicio</a> / Trabajos</p>
+        <h1>Trabajos realizados</h1>
+        <p>Algunos de los proyectos que hemos entregado a nuestros clientes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="cocinas">Cocinas</button>
+          <button class="filter" data-filter="muebles">Muebles</button>
+          <button class="filter" data-filter="puertas">Puertas</button>
+        </div>
+        <!-- Reemplaza las texturas por fotos reales (ver README) -->
+        <div class="gallery">
+          <figure class="gallery-item wood-1" data-cat="cocinas"><figcaption>Cocina en roble</figcaption></figure>
+          <figure class="gallery-item wood-2" data-cat="muebles"><figcaption>Mesa de comedor en parota</figcaption></figure>
+          <figure class="gallery-item wood-3" data-cat="puertas"><figcaption>Puerta principal en cedro</figcaption></figure>
+          <figure class="gallery-item wood-4" data-cat="muebles"><figcaption>Librero empotrado</figcaption></figure>
+          <figure class="gallery-item wood-5" data-cat="cocinas"><figcaption>Isla de cocina en nogal</figcaption></figure>
+          <figure class="gallery-item wood-6" data-cat="puertas"><figcaption>Puertas interiores en pino</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <h2>¿Te gustó algún trabajo?</h2>
+          <p>Hacemos uno igual o diseñamos algo único para ti.</p>
+        </div>
+        <a href="contacto.html" class="btn btn-light">Cotizar ahora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-logo">🪵 Carpintería Artesanal</p>
+        <p>Muebles a medida hechos con madera y dedicación.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="trabajos.html">Trabajos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Carpintería Artesanal. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
