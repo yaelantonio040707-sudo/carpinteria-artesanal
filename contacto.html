@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contacto | Carpintería Artesanal</title>
-  <meta name="description" content="Solicita tu cotización de muebles y trabajos de carpintería a medida.">
+  <title>Cotiza tu proyecto | Carpintería Alejandro</title>
+  <meta name="description" content="Cotiza tu mueble a medida: cocinas, closets, puertas y más. Te respondemos por WhatsApp.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 
   <header class="header">
     <nav class="nav container">
-      <a href="index.html" class="logo">🪵 Carpintería <span>Artesanal</span></a>
+      <a href="index.html" class="logo">🪵 Carpintería <span>Alejandro</span></a>
       <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       <ul class="nav-links">
         <li><a href="index.html">Inicio</a></li>
@@ -29,46 +29,220 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
-        <h1>Pide tu cotización</h1>
-        <p>Cuéntanos qué necesitas y te respondemos lo antes posible.</p>
+        <p class="breadcrumb"><a href="index.html">Inicio</a> / Cotizar</p>
+        <h1>Cotiza tu proyecto</h1>
+        <p>Cuéntanos qué tienes en mente. Te respondemos por WhatsApp en menos de <strong data-config="horasRespuesta">24</strong> horas hábiles.</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container contact">
-        <div>
-          <h2 class="section-title left">Datos de contacto</h2>
-          <ul class="contact-info">
-            <li>📍 Tu dirección aquí</li>
-            <li>📞 Tu teléfono aquí</li>
-            <li>✉️ tucorreo@ejemplo.com</li>
-            <li>🕗 Lun a Sáb, 9:00 – 18:00</li>
-          </ul>
-        </div>
-        <form class="form" id="contact-form" novalidate>
-          <label>Nombre
-            <input type="text" name="nombre" required>
-          </label>
-          <label>Teléfono o correo
-            <input type="text" name="contacto" required>
-          </label>
-          <label>Servicio
-            <select name="servicio">
-              <option>Cocina integral</option>
-              <option>Puertas y ventanas</option>
-              <option>Closet o vestidor</option>
-              <option>Mueble a medida</option>
-              <option>Restauración</option>
-              <option>Otro</option>
-            </select>
-          </label>
-          <label>Mensaje
-            <textarea name="mensaje" rows="5" required></textarea>
-          </label>
-          <button type="submit" class="btn">Enviar</button>
-          <p class="form-msg" role="status"></p>
+      <div class="container quote-layout">
+
+        <!-- ============ FORMULARIO POR PASOS ============ -->
+        <form class="quote" id="cotizacion-form" novalidate>
+          <ol class="stepper" aria-label="Pasos de la cotización">
+            <li class="active" data-step-indicator="1"><span>01</span> Sobre ti</li>
+            <li data-step-indicator="2"><span>02</span> Tu proyecto</li>
+            <li data-step-indicator="3"><span>03</span> Detalles y envío</li>
+          </ol>
+
+          <!-- Paso 1 -->
+          <fieldset class="step active" data-step="1">
+            <legend>01 · Sobre ti</legend>
+
+            <div class="field">
+              <span class="field-label">Tipo de cliente *</span>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="tipoCliente" value="Particular / casa" required checked><span>🏠 Particular / casa</span></label>
+                <label class="chip"><input type="radio" name="tipoCliente" value="Arquitecto o diseñador"><span>📐 Arquitecto o diseñador</span></label>
+                <label class="chip"><input type="radio" name="tipoCliente" value="Constructora"><span>🏗️ Constructora</span></label>
+                <label class="chip"><input type="radio" name="tipoCliente" value="Negocio u oficina"><span>🏢 Negocio u oficina</span></label>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <label class="field">Nombre completo *
+                <input type="text" name="nombre" autocomplete="name" required>
+              </label>
+              <label class="field">Teléfono o WhatsApp *
+                <input type="tel" name="telefono" autocomplete="tel" inputmode="tel" required>
+              </label>
+              <label class="field">Correo <small>(opcional)</small>
+                <input type="email" name="correo" autocomplete="email">
+              </label>
+              <label class="field">¿Cómo nos encontraste?
+                <select name="fuente">
+                  <option value="">Selecciona…</option>
+                  <option>Código QR</option>
+                  <option>Google</option>
+                  <option>Facebook / Instagram</option>
+                  <option>Recomendación</option>
+                  <option>Inteligencia artificial (ChatGPT, Claude, etc.)</option>
+                  <option>Ya soy cliente</option>
+                  <option>Otro</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Paso 2 -->
+          <fieldset class="step" data-step="2">
+            <legend>02 · Tu proyecto</legend>
+
+            <div class="field">
+              <span class="field-label">¿Qué necesitas? * <small>(puedes elegir varios)</small></span>
+              <div class="chips" data-group="servicios">
+                <label class="chip"><input type="checkbox" name="servicios" value="Cocina"><span>🍳 Cocina</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Closet / vestidor"><span>👔 Closet / vestidor</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Puertas"><span>🚪 Puertas</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Mueble a medida"><span>🪑 Mueble a medida</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Mueble de baño"><span>🛁 Mueble de baño</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Escaleras / barandal"><span>🪜 Escaleras</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Restauración"><span>🛠️ Restauración</span></label>
+                <label class="chip"><input type="checkbox" name="servicios" value="Otro"><span>✨ Otro</span></label>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <label class="field">Material deseado
+                <select name="material">
+                  <option value="">Aún no sé / me asesoran</option>
+                  <option>Pino</option>
+                  <option>Cedro</option>
+                  <option>Roble</option>
+                  <option>Nogal</option>
+                  <option>Parota</option>
+                  <option>Tornillo</option>
+                  <option>MDF / melamina</option>
+                  <option>Otro</option>
+                </select>
+              </label>
+              <label class="field">Ciudad o zona de la obra *
+                <input type="text" name="ciudad" required>
+              </label>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Medidas aproximadas <small>(en metros, opcional)</small></span>
+              <div class="grid-3">
+                <label class="field sub">Ancho <input type="number" name="ancho" min="0" step="0.01" inputmode="decimal" placeholder="2.40"></label>
+                <label class="field sub">Alto <input type="number" name="alto" min="0" step="0.01" inputmode="decimal" placeholder="2.10"></label>
+                <label class="field sub">Fondo <input type="number" name="fondo" min="0" step="0.01" inputmode="decimal" placeholder="0.60"></label>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <label class="field">Etapa de la obra
+                <select name="etapa">
+                  <option value="">Selecciona…</option>
+                  <option>Apenas es una idea</option>
+                  <option>Tengo diseño o planos</option>
+                  <option>Obra en construcción</option>
+                  <option>Remodelación</option>
+                  <option>Reparación / mantenimiento</option>
+                </select>
+              </label>
+              <label class="field">Presupuesto estimado
+                <select name="presupuesto">
+                  <option value="">Aún no lo sé</option>
+                  <option>Menos de $10,000</option>
+                  <option>$10,000 a $30,000</option>
+                  <option>$30,000 a $80,000</option>
+                  <option>Más de $80,000</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Paso 3 -->
+          <fieldset class="step" data-step="3">
+            <legend>03 · Detalles y envío</legend>
+
+            <label class="field">Describe tu proyecto *
+              <textarea name="descripcion" rows="5" required placeholder="Ej. Closet de 2 puertas corredizas con cajonera, color nogal, para recámara principal."></textarea>
+            </label>
+
+            <div class="grid-2">
+              <label class="field">Fecha deseada <small>(opcional)</small>
+                <input type="date" name="fecha">
+              </label>
+              <label class="field">Enlace de referencias <small>(opcional)</small>
+                <input type="url" name="referencias" placeholder="Pinterest, Google Drive…">
+              </label>
+            </div>
+
+            <div class="note">
+              📷 <strong>¿Tienes fotos o planos?</strong> Al enviar se abrirá WhatsApp con tu solicitud; ahí puedes adjuntar tus imágenes.
+            </div>
+
+            <label class="check">
+              <input type="checkbox" name="privacidad" required>
+              <span>Acepto el <a href="aviso-de-privacidad.html" target="_blank">aviso de privacidad</a> *</span>
+            </label>
+          </fieldset>
+
+          <p class="form-msg" role="alert"></p>
+
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-action="prev" hidden>← Atrás</button>
+            <button type="button" class="btn" data-action="next">Siguiente →</button>
+            <button type="submit" class="btn btn-whatsapp" data-action="submit" hidden>Enviar por WhatsApp</button>
+          </div>
         </form>
+
+        <!-- Pantalla de confirmación -->
+        <div class="quote quote-done" id="cotizacion-ok" hidden>
+          <div class="done-icon">✅</div>
+          <h2>¡Solicitud lista!</h2>
+          <p>Tu folio es <strong class="folio" id="folio">—</strong>. Guárdalo: lo usarás como referencia de pago.</p>
+          <p>Si WhatsApp no se abrió, toca el botón:</p>
+          <a class="btn btn-whatsapp" id="wa-retry" target="_blank" rel="noopener">Abrir WhatsApp</a>
+          <p class="muted">Recuerda adjuntar tus fotos o planos en el chat.</p>
+          <button type="button" class="btn btn-ghost" id="nueva-cotizacion">Hacer otra cotización</button>
+        </div>
+
+        <!-- ============ COLUMNA LATERAL ============ -->
+        <aside class="side">
+          <div class="side-card">
+            <h3>Contáctanos directo</h3>
+            <ul class="contact-info">
+              <li><a href="#" data-wa-link>💬 WhatsApp</a></li>
+              <li data-config-row="telefono">📞 <a data-config-tel></a></li>
+              <li data-config-row="correo">✉️ <a data-config-mail></a></li>
+              <li data-config-row="direccion">📍 <span data-config="direccion"></span></li>
+              <li>🕗 <span data-config="horario"></span></li>
+            </ul>
+            <a class="link" data-config-href="mapsUrl" target="_blank" rel="noopener">Cómo llegar →</a>
+            <a class="link" data-config-href="facebook" target="_blank" rel="noopener">Facebook →</a>
+          </div>
+
+          <div class="side-card">
+            <h3>Formas de pago</h3>
+            <p class="muted">Trabajamos con <strong>anticipo del <span data-config="porcentajeAnticipo">50</span>%</strong> y el resto a la entrega.</p>
+            <ul class="pay-list">
+              <li>🏦 Transferencia bancaria (SPEI)</li>
+              <li>💵 Efectivo en el taller</li>
+            </ul>
+            <div class="bank" id="bank-data" hidden>
+              <p><span>Banco</span><strong data-config="banco"></strong></p>
+              <p><span>Titular</span><strong data-config="titular"></strong></p>
+              <p><span>CLABE</span><strong data-config="clabe"></strong> <button type="button" class="copy" data-copy="clabe">Copiar</button></p>
+              <p class="muted">Usa tu <strong>folio</strong> como concepto o referencia.</p>
+            </div>
+            <p class="muted" id="bank-pending">Los datos para transferencia te los enviamos por WhatsApp al confirmar tu cotización.</p>
+          </div>
+
+          <div class="side-card side-accent">
+            <h3>¿Eres arquitecto o diseñador?</h3>
+            <p>Trabajamos con tus planos y especificaciones. Escríbenos y coordinamos tu proyecto.</p>
+          </div>
+
+          <div class="side-card" data-config-row="resenaGoogle">
+            <h3>¿Ya trabajamos juntos?</h3>
+            <p class="muted">Tu opinión nos ayuda muchísimo.</p>
+            <a class="link" data-config-href="resenaGoogle" target="_blank" rel="noopener">Déjanos una reseña en Google ⭐</a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
@@ -76,7 +250,7 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-logo">🪵 Carpintería Artesanal</p>
+        <p class="footer-logo">🪵 Carpintería Alejandro</p>
         <p>Muebles a medida hechos con madera y dedicación.</p>
       </div>
       <ul class="footer-links">
@@ -84,11 +258,14 @@
         <li><a href="trabajos.html">Trabajos</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="aviso-de-privacidad.html">Aviso de privacidad</a></li>
       </ul>
     </div>
-    <p class="footer-copy">© <span id="year"></span> Carpintería Artesanal. Todos los derechos reservados.</p>
+    <p class="footer-copy">© <span id="year"></span> Carpintería Alejandro. Todos los derechos reservados.</p>
   </footer>
 
+  <script src="config.js"></script>
   <script src="script.js"></script>
+  <script src="contacto.js"></script>
 </body>
 </html>

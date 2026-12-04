@@ -7,7 +7,9 @@ Página web de presentación para un negocio de carpintería: servicios, galerí
 - `servicios.html`: Servicios y proceso de trabajo
 - `trabajos.html`: Galería con filtros
 - `nosotros.html`: Historia, cifras y valores
-- `contacto.html`: Datos de contacto y formulario de cotización
+- `contacto.html` + `contacto.js`: Cotización por pasos que se envía al WhatsApp del dueño con folio de referencia
+- `aviso-de-privacidad.html`: Plantilla de aviso de privacidad (completar los datos entre [corchetes])
+- `config.js`: **datos del negocio** (WhatsApp, teléfono, correo, dirección, horario, datos bancarios). Cámbialos aquí
 - `styles.css`: estilos compartidos (colores tipo madera, diseño adaptable a celular)
 - `script.js`: menú móvil, filtros de galería, contadores y validación del formulario
 

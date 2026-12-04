@@ -49,22 +49,3 @@ if (counters.length) {
   }, { threshold: 0.5 });
   counters.forEach((c) => observer.observe(c));
 }
-
-// Formulario de contacto (solo validación; para enviar de verdad conecta un servicio como Formspree)
-const form = document.getElementById("contact-form");
-if (form) {
-  const msg = form.querySelector(".form-msg");
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const data = new FormData(form);
-    const vacio = ["nombre", "contacto", "mensaje"].some((k) => !data.get(k).trim());
-    if (vacio) {
-      msg.textContent = "Por favor llena nombre, contacto y mensaje.";
-      msg.className = "form-msg error";
-      return;
-    }
-    msg.textContent = `¡Gracias, ${data.get("nombre")}! Te contactaremos pronto.`;
-    msg.className = "form-msg ok";
-    form.reset();
-  });
-}
